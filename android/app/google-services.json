@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "230466047968",
+    "project_id": "recipy-20281",
+    "storage_bucket": "recipy-20281.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230466047968:android:55b37d7360c03da31c6585",
+        "android_client_info": {
+          "package_name": "com.example.recipeproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "230466047968-b8fg049fdtdaqcpqdorjhm0lkb5erf34.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXZ8P090rik1mvZ-jszRGXU7V0jayghMA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "230466047968-b8fg049fdtdaqcpqdorjhm0lkb5erf34.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "230466047968-lqtto2qrrjfpmapfb39vd19mnfob0stl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.recipeproject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
